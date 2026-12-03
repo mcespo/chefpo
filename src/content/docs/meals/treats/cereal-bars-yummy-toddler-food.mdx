@@ -1,0 +1,128 @@
+---
+title: 3-Ingredient Cereal Bars
+description: No-bake peanut butter and honey cereal bars from Yummy Toddler Food, with a nut-free SunButter version. Best served cold.
+lastUpdated: 2026-12-02
+hero:
+  tagline: N O   B A K E !
+---
+
+import { Steps, Aside, Badge, Tabs, TabItem } from "@astrojs/starlight/components";
+import NutritionFacts from "../../../../components/NutritionFacts.astro";
+
+## 3-Ingredient Cereal Bars, Yummy Toddler Food
+
+### Description
+
+Based on the recipe by [Amy Palanjian of Yummy Toddler Food](https://www.yummytoddlerfood.com/3-ingredient-cereal-bars/). No-bake peanut butter and honey cereal bars, best served cold. The **SunButter** version swaps in sunflower seed butter for a nut-free bar that's safe for school lunches.
+
+**Yield:** 16 bars · **Total time:** 30 minutes (10 minutes active, plus chilling)
+
+<Badge text="Vegetarian" variant="success" />
+<Badge text="Nut-free (SunButter version)" variant="success" />
+<Badge text="Peanuts (peanut butter version)" variant="caution" />
+
+### Ingredients
+
+<Tabs syncKey="cereal-bar-version">
+  <TabItem label="Peanut Butter">
+
+    | Item                                | Amount           | Notes                          |
+    | ----------------------------------- | ---------------- | ------------------------------ |
+    | smooth natural peanut butter        | 129g (½ cup)     |                                |
+    | honey or brown rice syrup           | 170g (½ cup)     | brown rice syrup: check weight |
+    | O cereal, such as Cheerios          | 74g (2½ cups)    | plus up to 15g (½ cup) extra   |
+    | vanilla extract (optional)          | 2g (½ tsp)       |                                |
+
+  </TabItem>
+  <TabItem label="SunButter">
+
+    | Item                                | Amount           | Notes                          |
+    | ----------------------------------- | ---------------- | ------------------------------ |
+    | smooth sunflower seed butter        | 128g (½ cup)     | e.g. SunButter                 |
+    | honey or brown rice syrup           | 170g (½ cup)     | brown rice syrup: check weight |
+    | O cereal, such as Cheerios          | 74g (2½ cups)    | plus up to 15g (½ cup) extra   |
+    | vanilla extract (optional)          | 2g (½ tsp)       |                                |
+
+  </TabItem>
+</Tabs>
+
+### Tools
+
+| Items                   |
+| ----------------------- |
+| 8×8-inch baking pan     |
+| parchment paper         |
+| large heat-safe bowl    |
+
+### Recipe
+
+<Steps>
+1. **Line the pan:** Line the pan with parchment, leaving a 2-inch overhang on two sides.
+
+2. **Warm the binder:** In the bowl, combine the peanut butter (or SunButter) and honey. If stiff, microwave for 15–30 seconds, then stir.
+
+3. **Fold in the cereal:** Gently fold in the cereal and vanilla until evenly coated. If very sticky, add up to 15g (½ cup) more cereal.
+
+4. **Press:** Press the mixture evenly into the pan, including the corners.
+
+5. **Chill:** Chill for at least 20 minutes.
+
+6. **Slice:** Lift out by the parchment and slice into 16 bars.
+</Steps>
+
+<Aside type="tip">
+  **Storage:** Fridge, in an airtight container, up to 2 weeks — wrapping bars individually is optional. Freezer, wrapped, up to 3 months. Bars soften at room temperature, so pack an ice pack for lunches.
+</Aside>
+
+<Aside type="note">
+  **Swaps:** Brown rice syrup gives a slightly firmer hold than honey. Rice Krispies or Kix also work in place of the O cereal.
+</Aside>
+
+### Nutrition
+
+<Tabs syncKey="cereal-bar-version">
+  <TabItem label="Peanut Butter">
+
+    <NutritionFacts
+      calories={100}
+      servings={16}
+      servingSize="1 bar"
+      fat={4}           fatDv={5}
+      sodium={28}       sodiumDv={1}
+      carbs={14}        carbsDv={5}
+      fiber={1}         fiberDv={4}
+      totalSugars={10}
+      protein={3}
+      iron={2}          ironDv={11}
+    />
+
+    <Aside type="note">
+      **Published nutrition:** From Yummy Toddler Food (97 kcal per bar).
+    </Aside>
+
+  </TabItem>
+  <TabItem label="SunButter">
+
+    <NutritionFacts
+      calories={100}
+      servings={16}
+      servingSize="1 bar"
+      fat={5}             fatDv={6}
+      saturatedFat={0.4}  saturatedFatDv={2}
+      sodium={49}         sodiumDv={2}
+      carbs={14}          carbsDv={5}
+      fiber={0.9}         fiberDv={3}
+      totalSugars={10}
+      addedSugars={9}     addedSugarsDv={18}
+      protein={2}
+      calcium={21}        calciumDv={2}
+      iron={1.9}          ironDv={11}
+      potassium={82}      potassiumDv={2}
+    />
+
+    <Aside type="note">
+      **Estimated nutrition:** Calculated from the ingredients using USDA FoodData Central values (salted sunflower seed butter, honey) and the Cheerios label. Unsalted sunflower butter drops sodium to about 25mg per bar; brands with added sugar raise the sugar slightly.
+    </Aside>
+
+  </TabItem>
+</Tabs>
